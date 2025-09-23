@@ -1,0 +1,21 @@
+*{
+    padding: 0;
+    margin: 0;
+    position: relative;
+}
+.container{
+    display: flexbox;
+    background-color: lightgreen;
+    width: 100%;
+    height: fit-content;
+}
+.roww{
+    background-color: rgb(3, 169, 224);
+}
+.col-1{
+    background-color: rgb(253, 0, 0);
+
+}
+.col-2{
+    background-color: lightcoral;
+}
