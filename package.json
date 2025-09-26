@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@angular/animations": "^20.1.4",
+    "@angular/cdk": "^20.1.4",
+    "@angular/material": "^20.1.4",
+    "bcryptjs": "^3.0.2",
+    "bootstrap": "^5.3.8",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
